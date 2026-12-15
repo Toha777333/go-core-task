@@ -5,7 +5,6 @@ import (
 	"testing"
 )
 
-// func sliceExample(slice []int) []int {
 func TestSliceExample(t *testing.T) {
 	input := []int{0, 1, 2, 3, 4, 5, 6}
 	got := sliceExample(input)
@@ -16,7 +15,6 @@ func TestSliceExample(t *testing.T) {
 	}
 }
 
-// func addElements(slice []int, num int) []int {
 func TestAddElements(t *testing.T) {
 	input := []int{0, 1, 2, 3, 4, 5, 6}
 	got := addElements(input, 99)
@@ -27,7 +25,6 @@ func TestAddElements(t *testing.T) {
 	}
 }
 
-// func copySlice(slice []int) []int {
 func TestCopySlice(t *testing.T) {
 	input := []int{0, 1, 2, 3, 4, 5, 6}
 	got := copySlice(input)
@@ -42,7 +39,6 @@ func TestCopySlice(t *testing.T) {
 	}
 }
 
-// func removeElement(slice []int, index int) []int {
 func TestRemoveElement(t *testing.T) {
 	input := []int{0, 1, 2, 3, 4, 5, 6}
 	got := removeElement(input, 2)
